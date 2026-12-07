@@ -32,6 +32,10 @@ The verifier checks file hashes, sample layouts and metric values. It reproduces
 
 The CPU verification command runs from these files. A complete GPU rerun uses the original benchmark staging tree, including the pinned native local-FDTD runtime, parent manifests, and retained source and surface histories. See the source and case guides for the dependencies and the original directory layout. The archived timing comparison uses a single H100 and direct sampling on the WarpX grid at 625 mm.
 
-## Attribution and terms
+## License
 
-The bundled legacy JefiPIC subtree retains its archived [Apache 2.0 license](source/JefiPIC-charge_conservation/LICENSE.txt). Its provenance is recorded in the source manifest. WarpX and AMReX are upstream dependencies with separate licenses. The article and benchmark snapshots are attributed to the authors named above.
+Copyright 2026 Jian-Nan Chen.
+
+The software source code and scripts are licensed under the [Apache License, Version 2.0](LICENSE). The bundled legacy JefiPIC subtree retains its [original license file](source/JefiPIC-charge_conservation/LICENSE.txt) and source provenance.
+
+WarpX and AMReX are external dependencies distributed under their own licenses. Benchmark inputs, archived waveforms, and performance records are research artifacts outside the scope of the software license.
