@@ -1,0 +1,6 @@
+axial_distance_mm,standalone_paired_workers,jefi_wall_s,warpx_wall_s,timing_scope,warpx_unchanged_count_samples_of_164,total_e_relative_l2_pct,total_ez_relative_l2_pct,jefi_in_use_gib,warpx_main_arena_in_use_gib,warpx_initial_arena_gib_approx,jefi_sampled_process_gib,warpx_sampled_process_gib
+224,false,188.25921055302024,44.97088276804425,JefiPIC shared source work plus one replay; WarpX native executable,164,1.3606661139336294,0.34353043927417326,3.1634764671325684,17.44921875,59,,
+320,false,188.92750165890902,71.96580209303647,External GPU activity sampled during the JefiPIC run,164,2.7502322418378515,0.40902833540622174,3.1634764671325684,22.7333984375,59,,
+625,true,187.7910512466915,203.90726319514215,Complete worker wall times on the same H100,164,2.326844564737147,0.6784799006808312,3.1634764671325684,39.1767578125,8,3.759765625,40.17578125
+650,false,201.6241471823305,213.56176312919706,GPU activity qualification; WarpX particle count changes in the window,95,2.2844114347546953,0.6977688447930387,3.1634764671325684,40.5546875,8,,
+700,false,187.81955514103174,242.9827390909195,WarpX particle count changed before the window,0,2.289097146832737,1.079276264645341,3.1634764671325684,43.224609375,8,,

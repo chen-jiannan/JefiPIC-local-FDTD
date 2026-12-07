@@ -1,0 +1,131 @@
+{
+  "case_id": "P55AY_REALCLOUD_B2_V032_NATIVE_CLOCK_V1",
+  "date": "20261118",
+  "particle_case": "output_huygens_control_timespace_aligned_hp25_v219/val/case_0000.npz",
+  "paths": {
+    "A": "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/benchmark_common.py",
+    "R": "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/refined_nopec_common.py",
+    "W": "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/warmrelease_common.py",
+    "CC": "V036_farfield_distance_observation_scaling_V2/v032_tools/200_cc_cic_face_deposition_v032.py",
+    "SJ": "V036_farfield_distance_observation_scaling_V2/v032_tools/201_staggered_jefi_v61_timeindex_v032.py",
+    "AUDIT": "V036_farfield_distance_observation_scaling_V2/v035_tools/222_v035_common.py",
+    "MASK": "V036_farfield_distance_observation_scaling_V2/v035_tools/v036_fixed_index_mask_kernels.py",
+    "SHADOW": "V036_farfield_distance_observation_scaling_V2/v035_tools/v036_fixed_index_shadow.py"
+  },
+  "original_cloud": {
+    "x0_sha256": "bca746345cceadfcd03d9ae10a3675524feb535b2a7a4e7ddc3c2bc0c029e7c1",
+    "vtarget_sha256": "ec35d2429d114f90ee2cf4c85a98fac309bf2dff5ab32d00cf72e1d5e3cbf3d3",
+    "electron_qmacro": -1.25e-05
+  },
+  "locked_files": {
+    "JefiPIC-charge_conservation/EMsolver/cuda_functions.py": "5b62cccfef282d3455374d32ac6924f91e68ac9b23c59af422c5b0f1c52f602d",
+    "JefiPIC-charge_conservation/EMsolver/solver.py": "78d5f1167250d6dd6dc324ba8177f3c326903cab38fc53a1a897bc5a2dcbd248",
+    "JefiPIC-charge_conservation/Particle_transport/cuda_kernels.py": "fb55a46989cd26080180115b146ea805f62e057ad56e9c2a7619ce6ed3e936f7",
+    "JefiPIC-charge_conservation/Particle_transport/main.py": "19ebf0187f9dd6277d5558ff721a67aebece2036fdade274368fa404dc051830",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/86_v023_common.py": "f8d0be0b5b4dd0432cc4c6b1c49cf65ae05b1077fd65bc8c1e206e928a24a85f",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/benchmark_common.py": "df8de4c1c79e520e25068f91b1a60b9ba3d85072aa3dda31673a1e16666a23d4",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/helpers.py": "c1bcdeb6978273fc5bd7ff22119e6c3d3c27cd7775a5186a059b59d3ddac73ae",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/jefimenko_state.py": "687d5d1ed0b7dad1b364394ccc1047d6699ca5b195e184a5b154a6e4f6323d83",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/source_mapper.py": "783cc08e035d18811ed72468df37a34a60b43b7ce2cf291dbb638360284bd237",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/streaming_local.py": "91cc24b97abe6732ff938c85bdbe9c796a191784569f064bda748d422d898639",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/pic_si.py": "52e923fae11d348c143371d5b6b95f1c6057bd5b703c7144a92dce34a7559fad",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/refined_nopec_common.py": "c122c50ac979444d329d1b64e9c125edbd55f94b9244e5c2b3db502cb77b4413",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/__init__.py": "d1f403b327761dde3d805ac97b6496c386d036016c1aba13a471865b2ad8d71e",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/case.py": "86846fc60ffa38b86ea356793f8173f44e13399bc378514c0d7b93bd8e98d128",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/io_utils.py": "d6fc111f4172c1ed1d76715b3dd5c8dec773cbe66e170ef89d3eeb73a0e2a000",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/metrics.py": "229549bddbdab35b70fea6eea45f5495597e23b6a1a8be8cfded0acf898031eb",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/solver3d.py": "39c160b1a31ea6190563a5519a270e53a6f00d4e5c57f6b5aa0adb43a9de9a0c",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/vendor/fdtd_core.py": "e93d47f2121ffafb8c594bc325796b1c08622c64744b152b4610656837d9bf18",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/warmrelease_common.py": "a5aa89926b2c133f7501e059a46346000b3e345515284e137face3785a66a9f8",
+    "V036_farfield_distance_observation_scaling_V2/v032_tools/200_cc_cic_face_deposition_v032.py": "6ee7903457401257a58d9c9950e973c34b94dcea932f1fc8a776c04b279d9bc8",
+    "V036_farfield_distance_observation_scaling_V2/v032_tools/201_staggered_jefi_v61_timeindex_v032.py": "0819e3c93f30363c659a880110276cf9d5bca0758492fa9335f3f51cb781c31a",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/refined_nopec_common.py": "c122c50ac979444d329d1b64e9c125edbd55f94b9244e5c2b3db502cb77b4413",
+    "V036_farfield_distance_observation_scaling_V2/v035_tools/222_v035_common.py": "2409cd05f733f05df065027fc0c9d84126d5f8b220816954c3d2570aa5b0f7b4",
+    "V036_farfield_distance_observation_scaling_V2/v035_tools/v036_fixed_index_mask_kernels.py": "b0267d64a41f342845cb7e5543af1e00ec289d0c1c6520bd294ff3a2eee69061",
+    "V036_farfield_distance_observation_scaling_V2/v035_tools/v036_fixed_index_shadow.py": "377223d9395eba5fb37a308cd08d9595e9ac1fe8a8ec20b8bd9dad9d3f41a976",
+    "output_huygens_control_timespace_aligned_hp25_v219/val/case_0000.npz": "b5b549858fd8f8d7a762cc5eefb415082a40c8bee33f8d11a5214baa2ee6e732"
+  },
+  "physics": {
+    "source_h": 0.004,
+    "dt": 0.0005773502691896258,
+    "tau": 0.022170250336881636,
+    "crop_global_start": [
+      97,
+      95,
+      65
+    ],
+    "crop_shape": [
+      74,
+      143,
+      123
+    ],
+    "native_embedded_shift": [
+      0.06,
+      0.06,
+      0.06
+    ],
+    "history_len": 640,
+    "source_slots": 625,
+    "source_intervals": 624,
+    "local_h": 0.008,
+    "coarse_dt": 0.002309401076758503,
+    "TF": 4,
+    "steps": 156,
+    "plane": 0.71,
+    "bounds": [
+      0.71,
+      0.87,
+      0.006,
+      1.014,
+      0.006,
+      1.014
+    ],
+    "field_window": [
+      0.14,
+      0.35
+    ],
+    "surface_window": [
+      0.12,
+      0.34
+    ],
+    "pml_thickness": 0.08,
+    "guard_thickness": 0.064,
+    "cloud_particles_per_species": 200000
+  },
+  "startup_min_free_GiB": 32,
+  "runtime_reserve_GiB": 8,
+  "host_min_GiB": 64,
+  "disk_min_GiB": 2,
+  "geometry_helper_SHA256": "090f80e4638e81b562f48de78a98a1ce60a860f2c69ed3e64b876b3776e62fca",
+  "bundled_evidence": {
+    "A_LW_AND_BASELINES.npz": "fa2780a388bd84fe72b29ca30af15b2f9d5ff9884d9474704ca542caecb4541b",
+    "A_LW_QUALITY.json": "844a2711e21d6a083da44cd59691883a329215ac1d8f1bf5a4e5e3d873bd820e",
+    "A_ORIGINAL_CONTRACT.json": "afd022b16fc8ad8892e0e4c1ae9452e650f636e48bcc05ecd67376a99bcee250",
+    "A_QV_FIELDS.npz": "ae0a348d17042bd7423f983b9d02d0cad1f3698d3cde460d1551e173d19d4548",
+    "A_QV_QUALITY.json": "f81242f3cd2e63d3a4f3efea0b350a8ea5b2c010b4612e0627e0f149d6fcdd16",
+    "A_QV_REPORT.json": "a7a812d77acdf146fceea9f9f1f5b4cac9f73a6956fb439e6ae0536ef9c2b616",
+    "A_QV_SOURCE_HASHES.json": "44fc0787449d04752590539b87013ed1d84943f10653a749fc867b459ac6e927",
+    "AA_NATIVE_OBSERVERS.npz": "9d820360fed2ecd49201bff1d97cff9c7ac0773f34d1c104773eec31895e7563",
+    "AV_CLOUD.json": "557f7ac003728af36bc6d0c1628486d399764a9d446e5d6461f850ded34d89cf",
+    "AV_GEOMETRY.npz": "78e1e6d81ee1aafda4f7e65718905193b8a54ba44b59c808631eafa44dad89be",
+    "AV_PHASE.json": "94ecf9778dfb48d05f4fb6fcac78e9acd08642acdf27bdcc34c98c9acc197380",
+    "AV_QV_AND_REFERENCE.npz": "a791fd46da22276dd297ced3b2a5f0d2d28303c98bf0e652fe9c1e6b382e80fe",
+    "AV_REPORT.json": "0ec4c5b13c1a246f4fe633b5617a308d4be9c9e4c534bd82d8d5c339dc264437",
+    "AV_SURFACE_QUALITY.json": "9579cfdf63ed46a36ea830d0f0b7356008b33757ac42502e4600eb09bc2ca16d"
+  },
+  "scope": "One original V032 CC branch, AV fixed cloud/geometry/reference",
+  "original_P55C_strict_gate": "FAIL_P55C_RELATIVE_SOURCE_DIAGNOSTIC",
+  "qv_Maxwell_constraints": "UNRESOLVED_RETAINED_NOT_TESTED_BY_THIS_EXPERIMENT",
+  "full_ABC_certification": false,
+  "production_adopted": false,
+  "parent_AV_case_id": "P55AV_ALL400K_QV_B2_MIRROR071_V1",
+  "incoming_clock": "P55AA NATIVE_CLOCK_ALL: rho, Jbar, Drho, DJbar at k,k-.5,k-.5,k-1 fine ticks",
+  "reused_input_archives": {
+    "AV_result_catalog_SHA256": "f5efea63171c463760287a72d42678a8241bd12268fbb9e70f48b17d3f901115",
+    "AW_surface_geometry_sealed_SHA256": "78e1e6d81ee1aafda4f7e65718905193b8a54ba44b59c808631eafa44dad89be",
+    "AA_native_clock_original_full_field_SHA256": "8b57e8c250973b9fd26529ec146638faec7737a9e17a9e09f0003f666665d33b",
+    "AA_native_clock_source_file_SHA256": "a682ff794cb886c19a19377a279734e4b853317ff3a81a970df9a020e47ed8dc"
+  }
+}

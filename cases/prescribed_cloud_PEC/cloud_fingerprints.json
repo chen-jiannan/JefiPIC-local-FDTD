@@ -1,0 +1,13 @@
+{
+  "all_initial_x_SHA256": "bca746345cceadfcd03d9ae10a3675524feb535b2a7a4e7ddc3c2bc0c029e7c1",
+  "all_target_v_SHA256": "ec35d2429d114f90ee2cf4c85a98fac309bf2dff5ab32d00cf72e1d5e3cbf3d3",
+  "parents_per_species": 25000,
+  "particles_per_species": 200000,
+  "total_charge_particles": 400000,
+  "electron_qmacro": -1.25e-05,
+  "ion_qmacro": 1.25e-05,
+  "original_unedited_loader_fragments_SHA256": {
+    "A": "df452aa7e5f5d6ca2d06184c4cefd0b831a859819cc26589ab5dbba257f09ad9",
+    "R": "060f8d1266195ccf5496083cca620a98ef1420ab547b35e74add85e4a132c70c"
+  }
+}

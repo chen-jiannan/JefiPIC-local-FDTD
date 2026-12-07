@@ -1,0 +1,568 @@
+{
+  "format_version": 1,
+  "cases": [
+    {
+      "id": "cloud_direct_full",
+      "file": "cloud_direct_full.csv.gz",
+      "sha256": "1e17dd4d5aa09b3a0aeb72b06af8abfbccc644fd563489a84310774facb916fc",
+      "frames": 288,
+      "probes": 76,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        0.027712812921102038,
+        0.35911186743594725
+      ],
+      "units": {
+        "time": "ct/L0",
+        "coords": "x/L0, y/L0, z/L0",
+        "E": "benchmark-normalized E",
+        "B": "benchmark-normalized B"
+      },
+      "series": {
+        "jefipic_g4": "JEFI_NATURAL_G4",
+        "lw": "LW"
+      },
+      "source": {
+        "source_file": "A_ARCHIVE_FIELDS.npz",
+        "source_npz_sha256": "e27b4b446c10293ceebd79828fd3979eb5ce7a2e164d36f32647e36c626aa8ba",
+        "time_array": "times",
+        "point_array": "points"
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic_g4",
+          "reference": "lw",
+          "relative_l2": {
+            "E": 0.016525127703921443,
+            "B": 0.025259337723366825,
+            "Ex": 0.016775690974542835,
+            "Ey": 0.01269063148609754,
+            "Ez": 0.020593607826939926,
+            "Bx": 0.06963072554437759,
+            "By": 0.03446971099050751,
+            "Bz": 0.017891927592563344
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloud_direct_overlap",
+      "file": "cloud_direct_overlap.csv.gz",
+      "sha256": "70ff00d0401098668085c32fb4f394187812d178b5303b21072b426a0888f990",
+      "frames": 91,
+      "probes": 27,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        0.1408734656822687,
+        0.348719562590534
+      ],
+      "units": {
+        "time": "ct/L0",
+        "coords": "x/L0, y/L0, z/L0",
+        "E": "benchmark-normalized E",
+        "B": "benchmark-normalized B"
+      },
+      "series": {
+        "jefipic_g4": "B2_EA_NATURAL_G4",
+        "lw": "B2_LW"
+      },
+      "source": {
+        "source_file": "A_ARCHIVE_FIELDS.npz",
+        "source_npz_sha256": "e27b4b446c10293ceebd79828fd3979eb5ce7a2e164d36f32647e36c626aa8ba",
+        "time_array": "B2_times",
+        "point_array": "B2_points"
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic_g4",
+          "reference": "lw",
+          "relative_l2": {
+            "E": 0.01623771553345466,
+            "B": 0.02381741668569381,
+            "Ex": 0.016694112281367524,
+            "Ey": 0.011891768686028656,
+            "Ez": 0.021022948813890958,
+            "Bx": 0.07166723283722327,
+            "By": 0.03444673712232693,
+            "Bz": 0.01631690320812954
+          }
+        }
+      ]
+    },
+    {
+      "id": "oblique_plane_reflection",
+      "file": "oblique_plane_reflection.csv.gz",
+      "sha256": "528d56c834df991ba83efab44b3520452d4e7da9f53e9e6a979a15d403663c1b",
+      "frames": 92,
+      "probes": 9,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        0.2240119044455748,
+        0.3290896534380867
+      ],
+      "units": {
+        "time": "ct/L0",
+        "coords": "x/L0, y/L0, z/L0",
+        "E": "benchmark-normalized E",
+        "B": "benchmark-normalized B"
+      },
+      "series": {
+        "single_layer": "scattered",
+        "plane_image": "scattered_exact"
+      },
+      "source": {
+        "source_file": "P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_RESULTS.zip",
+        "archive_member": "results/candidate/B1_OBLIQUE_FIELDS.npz",
+        "source_npz_sha256": "b8ec3125685bd907d3653dbf4c67daa4c875d62b0587dc247454aa508cb69776",
+        "time_array": "scatter_times",
+        "point_array": "scatter_points"
+      },
+      "comparisons": [
+        {
+          "candidate": "single_layer",
+          "reference": "plane_image",
+          "relative_l2": {
+            "E": 0.013733614506290707,
+            "B": 0.011900775443641168,
+            "Ex": 0.0509773602526168,
+            "Ey": 0.011309370463109375,
+            "Ez": 0.011386900063828522,
+            "Bx": 0.013608562090290603,
+            "By": 0.012050028411370088,
+            "Bz": 0.011424143703717443
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuboid_d625_total",
+      "file": "cuboid_d625_total.csv.gz",
+      "sha256": "5e790da3617763382d05e0c57379db1ff2eae0cd09477f235d79ad0b3af5adc3",
+      "frames": 164,
+      "probes": 1,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        2.3255137887451826e-09,
+        2.4563099603502138e-09
+      ],
+      "units": {
+        "time": "s",
+        "coords": "m",
+        "E": "V/m",
+        "B": "T"
+      },
+      "series": {
+        "jefipic_g4": "G4_total_SI",
+        "warpx_direct": "WarpX_total_SI"
+      },
+      "source": {
+        "source_file": "P55EV_D625_PAIR_RESULTS.zip",
+        "archive_member": "D625_MATCHED_FIELDS.npz",
+        "source_npz_sha256": "6a10053fdca4eb7da430ec6fc1711efac4ea679c017ac57a29d51d05d270cc3d",
+        "time_array": "time_s",
+        "point_array": "point_m"
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic_g4",
+          "reference": "warpx_direct",
+          "relative_l2": {
+            "E": 0.023268445647371475,
+            "Ez": 0.006784799006808312
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuboid_d625_surface_projection",
+      "file": "cuboid_d625_surface_projection.csv.gz",
+      "sha256": "5ed2a7d4d34f4e63c62262cc0f93b0f70d0cb182b45f19a851a4bd38169b4766",
+      "frames": 164,
+      "probes": 1,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        2.3255137887451826e-09,
+        2.4563099603502138e-09
+      ],
+      "units": {
+        "time": "s",
+        "coords": "m",
+        "E": "V/m",
+        "B": "T"
+      },
+      "series": {
+        "expanded_direct": "WarpX_expanded_same_run_direct",
+        "expanded_2h": "WarpX_expanded_cubic_2h",
+        "expanded_h": "WarpX_expanded_cubic_h",
+        "compact_2h": "WarpX_P55FI_compact_2h",
+        "jefipic_g4": "JefiPIC_G4"
+      },
+      "source": {
+        "source_file": "P55FK_D625_HUYGENS_RESULTS.zip",
+        "archive_member": "MATCHED_FIELDS.npz",
+        "source_npz_sha256": "d46e61cb5d9745cf0d4508773e3ad60c61f175210942386bff0ffe4f61f4e51b",
+        "time_array": "D625_t_s",
+        "point_array": "D625_point_m"
+      },
+      "comparisons": [
+        {
+          "candidate": "expanded_2h",
+          "reference": "expanded_direct",
+          "relative_l2": {
+            "E": 0.09335647630722028,
+            "Ez": 0.0317520288813854
+          }
+        },
+        {
+          "candidate": "expanded_h",
+          "reference": "expanded_direct",
+          "relative_l2": {
+            "E": 0.0988749221461237,
+            "Ez": 0.030557931881017877
+          }
+        },
+        {
+          "candidate": "jefipic_g4",
+          "reference": "expanded_direct",
+          "relative_l2": {
+            "E": 0.02326844564737085,
+            "Ez": 0.006784799006808023
+          }
+        },
+        {
+          "candidate": "compact_2h",
+          "reference": "expanded_2h",
+          "relative_l2": {
+            "E": 7.965154322869278e-11,
+            "Ez": 6.688532284151255e-11
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuboid_d072_pec_total",
+      "file": "cuboid_d072_pec_total.csv.gz",
+      "sha256": "a22dc128046f0fbe4a2404d44f41d45e5fbfd4fbcf6859905cb2b519082464c7",
+      "frames": 164,
+      "probes": 1,
+      "coordinates": [
+        "time",
+        "x",
+        "y",
+        "z"
+      ],
+      "components": [
+        "Ex",
+        "Ey",
+        "Ez",
+        "Bx",
+        "By",
+        "Bz"
+      ],
+      "time_bounds": [
+        4.928174338102228e-10,
+        6.236136054152539e-10
+      ],
+      "units": {
+        "time": "s",
+        "coords": "m",
+        "E": "V/m",
+        "B": "T"
+      },
+      "series": {
+        "jefipic": "jefipic",
+        "warpx": "warpx"
+      },
+      "source": {
+        "inputs": [
+          {
+            "source_file": "D072_WINDOW.npy",
+            "sha256": "4f6c9f1dcd8b4b4cdaaffef2ae07ad84ad2f01d74f729481103372bb36826397"
+          },
+          {
+            "source_file": "JEFI_PEC_OBSERVABLES.npz",
+            "source_npz_sha256": "61fa21176fd6a4c93278771de048ca799c535624012cc51021121b958090e15d"
+          },
+          {
+            "source_file": "WARPX_PEC_OBSERVABLES.npz",
+            "source_npz_sha256": "65d4033a851f2297a7b7d2e7e36e0837d8e50eb994d2d2fe64f211949e49274e"
+          }
+        ],
+        "clock_alignment": "Linear interpolation to archived receiver times",
+        "time_array": "times",
+        "point_array": "points"
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic",
+          "reference": "warpx",
+          "relative_l2": {
+            "E": 0.005899448576088911,
+            "Ez": 0.003043499454012617
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuboid_d072_axial_fields",
+      "file": "cuboid_d072_axial_fields.csv.gz",
+      "sha256": "efed517335b26d57ec079bf1010ae31bf802629c9b7d8ba201a56b32ae5f80d9",
+      "frames": 164,
+      "probes": 1,
+      "coordinates": [
+        "time"
+      ],
+      "components": [
+        "delta_Ez"
+      ],
+      "time_bounds": [
+        492.81743381022284,
+        623.6136054152539
+      ],
+      "units": {
+        "time": "ps",
+        "fields": "V/m"
+      },
+      "series": {
+        "jefipic": "jefipic",
+        "warpx": "warpx"
+      },
+      "source": {
+        "source_file": "cuboid_receiver_fields.csv",
+        "source_csv_sha256": "2bf548ea81d287e1d1b5a26d12ef650382e7a56ab9cd80ea27994e6b15b991c5",
+        "origin": "Retained manuscript numerical figure export",
+        "time_array": "times",
+        "point_array": null
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic",
+          "reference": "warpx",
+          "relative_l2": {
+            "delta_Ez": 0.023553018262058734
+          }
+        }
+      ]
+    },
+    {
+      "id": "cuboid_post_feedback_axial_momentum",
+      "file": "cuboid_post_feedback_axial_momentum.csv.gz",
+      "sha256": "4fc069b5af14a4dd75716e89238619feef8b36e24c32fdfb016447748a4a6b58",
+      "frames": 731,
+      "probes": 1,
+      "coordinates": [
+        "time"
+      ],
+      "components": [
+        "electron_delta_Pz",
+        "ion_delta_Pz"
+      ],
+      "time_bounds": [
+        38.11544878060723,
+        623.889714250992
+      ],
+      "units": {
+        "time": "ps",
+        "momentum": "kg m/s"
+      },
+      "series": {
+        "jefipic": "jefipic",
+        "warpx": "warpx"
+      },
+      "source": {
+        "source_file": "cuboid_feedback_momentum.csv",
+        "source_csv_sha256": "7304b478be5e208c49e72ea1056bff673dd73194e9e1844bd3ad3996d92f25a6",
+        "origin": "Retained manuscript numerical figure export",
+        "retained_window": "Shared post-feedback rows of the archived plot export",
+        "time_array": "times",
+        "point_array": null
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic",
+          "reference": "warpx",
+          "relative_l2": {
+            "electron_delta_Pz": 0.009523042869274695,
+            "ion_delta_Pz": 0.009469537076559736
+          }
+        }
+      ]
+    },
+    {
+      "id": "plate_d072_axial_fields",
+      "file": "plate_d072_axial_fields.csv.gz",
+      "sha256": "7e435f7caf5a2727c9246d4ebd43c5543a55f69fc2cc926d49588d7d15741ae1",
+      "frames": 164,
+      "probes": 1,
+      "coordinates": [
+        "time"
+      ],
+      "components": [
+        "total_Ez",
+        "delta_Ez"
+      ],
+      "time_bounds": [
+        489.82153004962385,
+        620.6177016546551
+      ],
+      "units": {
+        "time": "ps",
+        "fields": "V/m"
+      },
+      "series": {
+        "jefipic": "jefipic",
+        "warpx": "warpx"
+      },
+      "source": {
+        "source_file": "plate_receiver_fields.csv",
+        "source_csv_sha256": "cdccd337ac220896be832c981eb3ddb67ed28a207c88bb0e79410c61639faf7c",
+        "origin": "Retained manuscript numerical figure export",
+        "time_array": "times",
+        "point_array": null
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic",
+          "reference": "warpx",
+          "relative_l2": {
+            "total_Ez": 0.021914426121123022,
+            "delta_Ez": 0.21634048146692708
+          }
+        }
+      ]
+    },
+    {
+      "id": "plate_post_feedback_axial_momentum",
+      "file": "plate_post_feedback_axial_momentum.csv.gz",
+      "sha256": "a2cc6e6da5c97127d2e0b28a5a1a43666724b3d79b7eff0459c01c7907e56a25",
+      "frames": 687,
+      "probes": 1,
+      "coordinates": [
+        "time"
+      ],
+      "components": [
+        "electron_delta_Pz",
+        "ion_delta_Pz"
+      ],
+      "time_bounds": [
+        73.4223908089592,
+        623.889714250992
+      ],
+      "units": {
+        "time": "ps",
+        "momentum": "kg m/s"
+      },
+      "series": {
+        "jefipic": "jefipic",
+        "warpx": "warpx"
+      },
+      "source": {
+        "source_file": "plate_feedback_momentum.csv",
+        "source_csv_sha256": "a271edbc015b8ce16f1c9b9fbb64b6c5c54f4a478bf8c934287e51fa68758c19",
+        "origin": "Retained manuscript numerical figure export",
+        "retained_window": "Shared post-feedback rows of the archived plot export",
+        "time_array": "times",
+        "point_array": null
+      },
+      "comparisons": [
+        {
+          "candidate": "jefipic",
+          "reference": "warpx",
+          "relative_l2": {
+            "electron_delta_Pz": 0.013399379836124777,
+            "ion_delta_Pz": 0.012736760350599912
+          }
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "id": "cloud_aligned_scatter_metrics",
+      "file": "b2_aligned_scatter_errors.csv",
+      "sha256": "2c557a73da8ae30991074d5518c650f072e6cab8af0a5137cc6405eb76eed2f2",
+      "rows": 27,
+      "frames_per_window": 91,
+      "columns": [
+        "distance",
+        "x",
+        "y",
+        "z",
+        "E_probe_pct",
+        "B_probe_pct",
+        "E_nine_probe_pct",
+        "B_nine_probe_pct"
+      ],
+      "source": {
+        "source_file": "aligned_scatter_accuracy.csv",
+        "source_csv_sha256": "2c557a73da8ae30991074d5518c650f072e6cab8af0a5137cc6405eb76eed2f2",
+        "origin": "Retained manuscript numerical figure export"
+      }
+    }
+  ]
+}

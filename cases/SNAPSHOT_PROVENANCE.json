@@ -1,0 +1,123 @@
+{
+  "purpose": "Curated source and compact research inputs, with archive coverage distinct from the original sealed release.",
+  "files": {
+    "analytic_oblique_PEC/BB_GEOMETRY.npz": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/evidence/BB_GEOMETRY.npz",
+      "bytes": 468475,
+      "sha256": "131f28156368255f60398229b606561f155d0f0a5ab88f3c05e3df6fc5e99470",
+      "kind": "exact archive member"
+    },
+    "analytic_oblique_PEC/BD_NEAR_POINTS.npy": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/evidence/BD_NEAR_POINTS.npy",
+      "bytes": 344,
+      "sha256": "b50d52c4144d1a78eb1431332b875f74b4fbf112c63cfa0df6efc8e75b35a41f",
+      "kind": "exact archive member"
+    },
+    "analytic_oblique_PEC/PHYSICAL_CONTRACT.json": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/CONTRACT.json",
+      "bytes": 3480,
+      "sha256": "738e0636032dc8a472d8a93a6a40db287551f5ca52688da51c5ff342b9e06906",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "39247426d908f0fc52684f92fb9c442c3efa03a86660623769a95a43ed7555ee",
+      "adaptation": "Use data-generation-relative path values and lock-table keys. The portable description is not the original sealed server contract."
+    },
+    "closed_loop_cuboid_D072/CASE.json": {
+      "origin": "work/p55bo_jefi_only/CASE.json",
+      "bytes": 1199,
+      "sha256": "e16e0d81a0ffdbaac8b32aa6cc9886c9843904384075fc1d401e89bc5f5b539f",
+      "kind": "exact archive member"
+    },
+    "closed_loop_cuboid_D072/D072_RECEIVER_CLOCK.npy": {
+      "origin": "work/p55eq_d072_warpx_free/evidence/D072_WINDOW.npy",
+      "bytes": 1440,
+      "sha256": "4f6c9f1dcd8b4b4cdaaffef2ae07ad84ad2f01d74f729481103372bb36826397",
+      "kind": "exact archive member"
+    },
+    "closed_loop_cuboid_D072/PHYSICAL_PLAN.json": {
+      "origin": "work/p55bp_d072_incident/evidence/PHYSICAL_PLAN.json",
+      "bytes": 15923,
+      "sha256": "0ffa6ef50fd76b7c896372eadec048c333346bc0376d61f59a4bc38189570190",
+      "kind": "exact archive member"
+    },
+    "closed_loop_cuboid_D072/WARPX_PEC_INPUT.gz": {
+      "origin": "work/p55eq_d072_warpx_free/evidence/WARPX_PEC_INPUT.gz",
+      "bytes": 53561,
+      "sha256": "2d86c086d2904e087a7df48d28cf032d588908a4df51e129af7de04379bdc004",
+      "kind": "exact archive member"
+    },
+    "closed_loop_cuboid_D072/particles.npz": {
+      "origin": "work/p55bo_jefi_only/case/particles.npz",
+      "bytes": 112949,
+      "sha256": "4d15ba6cdf3eddff0b8f98dac700d1aa9a190f87e98cea0c5b455b76222bce89",
+      "kind": "exact archive member"
+    },
+    "closed_loop_thin_plate_D072/CASE.json": {
+      "origin": "work/p55dk_plate_plasma_parity/case/CASE.json",
+      "bytes": 1448,
+      "sha256": "aaea9e2422d9a49cd569c456796c733d4c26d4961ae15bc8c0d39c52b695743b",
+      "kind": "exact archive member"
+    },
+    "closed_loop_thin_plate_D072/INITIALIZATION.json": {
+      "origin": "work/p55dk_plate_plasma_parity/case/INITIALIZATION.json",
+      "bytes": 744,
+      "sha256": "0eb823fb1b5e01a4158e889db3cdaaa8432ab6d609856dd6ad172c376c5237ff",
+      "kind": "exact archive member"
+    },
+    "closed_loop_thin_plate_D072/RECEIVER_CLOCK.npy": {
+      "origin": "work/p55dk_plate_plasma_parity/case/PROBE_TIMES.npy",
+      "bytes": 1440,
+      "sha256": "d925ff657f4a71ce0582c1ccf5313cbc813726faafcdb21820670f34bd642e9e",
+      "kind": "exact archive member"
+    },
+    "closed_loop_thin_plate_D072/particles.npz": {
+      "origin": "work/p55dk_plate_plasma_parity/case/particles.npz",
+      "bytes": 968053,
+      "sha256": "47c58f9a2eb0b4a5435726727e9b5fa684f4b41645a28b0a70ff57f717153593",
+      "kind": "exact archive member"
+    },
+    "distance_scan_and_D625_projection/D625_WARPX_BASE_INPUT.gz": {
+      "origin": "work/p55fk_d625_huygens/evidence/D625_INPUT_REPRODUCED.gz",
+      "bytes": 53613,
+      "sha256": "d193eb1f51bdbbdf47c52e616d43f296b8daf4523ea9da656db6c91737331b68",
+      "kind": "exact archive member"
+    },
+    "prescribed_cloud_PEC/cloud_fingerprints.json": {
+      "origin": "work/p55ay_realcloud_v032/evidence/AV_CLOUD.json",
+      "bytes": 558,
+      "sha256": "557f7ac003728af36bc6d0c1628486d399764a9d446e5d6461f850ded34d89cf",
+      "kind": "exact archive member"
+    },
+    "prescribed_cloud_PEC/comparison_surface_patch.npz": {
+      "origin": "work/p55ea_b2_all_face_quadrature/evidence/DY_CENTRAL_SURFACE.npz",
+      "bytes": 31811,
+      "sha256": "4c9218f46b0a2527c7b4098c5ef3961d2d9828e6c240da98b424b83deab27cad",
+      "kind": "exact archive member"
+    },
+    "prescribed_cloud_PEC/matched_query_inputs.npz": {
+      "origin": "work/p55ea_b2_all_face_quadrature/evidence/MATCHED_DIRECT_AND_DY_SCATTER.npz",
+      "bytes": 388303,
+      "sha256": "d2a940e48919688237baf9b4183533cdf17a9e8ea1c1aacdf8d5cee4a77f284d",
+      "kind": "exact archive member"
+    },
+    "prescribed_free_space/PRESCRIBED_SOURCE_CONTRACT.json": {
+      "origin": "work/p55ay_realcloud_v032/CONTRACT.json",
+      "bytes": 9013,
+      "sha256": "af6007480341a56ec2b1db44649acaec181f29838e13ceb9f5f5a83ae70a179c",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "a61f39c5041609df1400e2ab30e900800ee2ac22df6a2d81236a736d9e89267c",
+      "adaptation": "Use data-generation-relative path values and lock-table keys. The portable description is not the original sealed server contract."
+    },
+    "prescribed_free_space/geometry_and_LW_reference.npz": {
+      "origin": "work/p55dz_a_face_quadrature/evidence/A_REFERENCE.npz",
+      "bytes": 1075350,
+      "sha256": "dd6385cf914df19d27f45d63e334c8f3bb37b61ed690490dd67aa83394a67d54",
+      "kind": "exact archive member"
+    },
+    "prescribed_free_space/trajectory_receipts.json": {
+      "origin": "work/p55dz_a_face_quadrature/evidence/TRAJECTORY_RECEIPTS.json",
+      "bytes": 160001,
+      "sha256": "9925a010b91d5e53159c238434fd2066214ddb04762b33989ae8937d955f9c7d",
+      "kind": "exact archive member"
+    }
+  }
+}

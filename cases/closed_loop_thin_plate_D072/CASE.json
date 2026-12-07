@@ -1,0 +1,79 @@
+{
+  "case_id": "P55DK_PEC_PLATE_BIMODAL_TOPHAT_V1:D072",
+  "particle_sha256": "47c58f9a2eb0b4a5435726727e9b5fa684f4b41645a28b0a70ff57f717153593",
+  "particles_per_species": 42168,
+  "macro_weight": 51069.85538055605,
+  "electron_mass_kg": 9.1093837139e-31,
+  "ion_mass_kg": 2.67619508152e-26,
+  "charge_C": 1.602176634e-19,
+  "length_scale_m": 0.08,
+  "field_scale_V_m": 100000.0,
+  "box_m": [
+    [
+      -0.01,
+      -0.01,
+      0.0
+    ],
+    [
+      0.01,
+      0.01,
+      0.0033333333333333335
+    ]
+  ],
+  "domain_m": [
+    [
+      -0.04,
+      -0.04,
+      -0.1
+    ],
+    [
+      0.04,
+      0.04,
+      0.06
+    ]
+  ],
+  "warpx_grids": [
+    [
+      168,
+      168,
+      336
+    ]
+  ],
+  "warpx_pml_cells": [
+    28
+  ],
+  "jefi_source_left_norm": [
+    -0.15625,
+    -0.15625,
+    0.07291666666666667
+  ],
+  "jefi_source_shape": [
+    20,
+    20,
+    20
+  ],
+  "jefi_source_h_norm": 0.015625,
+  "local_h_norm": 0.010416666666666666,
+  "local_pml_cells": 10,
+  "local_guard_cells": 8,
+  "local_cfl": 0.5,
+  "timefactor": 4,
+  "steps": 778,
+  "drive_axis": "z",
+  "drive_V_m": 100000.0,
+  "drive_duration_s": 1.6e-10,
+  "post_near_s": 2e-10,
+  "post_far_s": 3.5e-10,
+  "probes_m": [
+    [
+      -0.016,
+      0.012,
+      -0.07200000000000001
+    ]
+  ],
+  "near_probe_count": 0,
+  "old_source_gate": "FAIL_P55C_RELATIVE_SOURCE_DIAGNOSTIC",
+  "dt_norm": 0.003007032652029301,
+  "dt_s": 8.024305006443627e-13,
+  "study_distance": "D072"
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "P55BG_B1_OBLIQUE_TE_TM_SIN4_V1",
+  "jefi_root": "JefiPIC-charge_conservation",
+  "runtime": "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime",
+  "source5_spec": {
+    "shape": [
+      41,
+      253,
+      253
+    ],
+    "spacing": [
+      0.004,
+      0.004,
+      0.004
+    ],
+    "left_boundary": [
+      0.708,
+      0.004,
+      0.004
+    ],
+    "physical_surface_bounds": [
+      0.71,
+      0.87,
+      0.006,
+      1.014,
+      0.006,
+      1.014
+    ]
+  },
+  "oblique_deg": 15.0,
+  "pulse_center_front_onset": 0.136,
+  "duration": 0.09,
+  "E_weights_TE_TM": [
+    0.8,
+    0.6
+  ],
+  "h": 0.004,
+  "local_dt": 0.0011547005383792516,
+  "cfl": 0.5,
+  "pml_cells": 20,
+  "guard_cells": 18,
+  "TF": 4,
+  "vector_target_relative_L2": 0.05,
+  "locked_files": {
+    "JefiPIC-charge_conservation/EMsolver/cuda_functions.py": "5b62cccfef282d3455374d32ac6924f91e68ac9b23c59af422c5b0f1c52f602d",
+    "JefiPIC-charge_conservation/EMsolver/solver.py": "78d5f1167250d6dd6dc324ba8177f3c326903cab38fc53a1a897bc5a2dcbd248",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/helpers.py": "c1bcdeb6978273fc5bd7ff22119e6c3d3c27cd7775a5186a059b59d3ddac73ae",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/jefimenko_state.py": "687d5d1ed0b7dad1b364394ccc1047d6699ca5b195e184a5b154a6e4f6323d83",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/source_mapper.py": "783cc08e035d18811ed72468df37a34a60b43b7ce2cf291dbb638360284bd237",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/streaming_local.py": "91cc24b97abe6732ff938c85bdbe9c796a191784569f064bda748d422d898639",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/__init__.py": "d1f403b327761dde3d805ac97b6496c386d036016c1aba13a471865b2ad8d71e",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/case.py": "86846fc60ffa38b86ea356793f8173f44e13399bc378514c0d7b93bd8e98d128",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/io_utils.py": "d6fc111f4172c1ed1d76715b3dd5c8dec773cbe66e170ef89d3eeb73a0e2a000",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/metrics.py": "229549bddbdab35b70fea6eea45f5495597e23b6a1a8be8cfded0acf898031eb",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/jefipic_local_fdtd/solver3d.py": "39c160b1a31ea6190563a5519a270e53a6f00d4e5c57f6b5aa0adb43a9de9a0c",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/vendor/local_fdtd/vendor/fdtd_core.py": "e93d47f2121ffafb8c594bc325796b1c08622c64744b152b4610656837d9bf18"
+  },
+  "parent_provenance": {
+    "BB_result_SHA256": "7bb0630ac0a839e7f023dccf4ff913765e36a3fcb14dd2cf1ffb929eb391fd95",
+    "BD_result_SHA256": "68787c43ac6e37ae0b4f5c290a21fd8b6b1409e08dcf23972847343389d5a20e",
+    "BD_aligned_fields_SHA256": "274ac768e1e2c973ba6d0510ab8aa0baad80aa05af551827586b52a699b390ac"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "table_sha256": "5e95da9af30791874aa3dfb8495dbdd6b425fc1b280271fa662bdce4b77cba02",
+  "sources": [
+    {
+      "label": "Archived distance figure data",
+      "name": "receiver_distance_performance.csv",
+      "sha256": "647bdb3914212cb4ffcb19f88338b19fe1c628aea368ff3769f156ed5db499b3"
+    },
+    {
+      "label": "Independent D625 pair",
+      "name": "P55EV_D625_PAIR_RESULTS.zip",
+      "sha256": "1e02c59109df0b703ba147fb9ded9d7470cce7ae177f36b587a509304c144d13",
+      "member": "D625_PAIR_REPORT.json",
+      "member_sha256": "90aad94d8d8226d9c118ec5fe93f036a3eb64746b380643a45b5c2587ceea70c"
+    }
+  ],
+  "selection": "Archived distance scan at 224, 320, 650 and 700 mm. Independent P55EV pair at 625 mm."
+}

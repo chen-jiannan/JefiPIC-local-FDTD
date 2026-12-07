@@ -1,0 +1,5 @@
+# Preserve the byte content recorded in the archived manifests.
+/source/** -text
+/cases/** -text
+/verification/data/** -text
+/performance/distance_scan.csv -text

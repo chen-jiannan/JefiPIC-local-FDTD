@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact and its accompanying paper when using the code or benchmark data."
+title: "JefiPIC-local-FDTD"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Jian-Nan
+    orcid: "https://orcid.org/0000-0003-4449-9125"
+  - family-names: Wang
+    given-names: Hong-Guang
+    orcid: "https://orcid.org/0000-0001-8994-4523"
+  - family-names: Li
+    given-names: Yong-Dong
+    orcid: "https://orcid.org/0000-0001-8756-0438"

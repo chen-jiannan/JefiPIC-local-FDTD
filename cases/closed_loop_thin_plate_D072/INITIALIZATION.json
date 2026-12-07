@@ -1,0 +1,38 @@
+{
+  "seed": 551202,
+  "sampler": "NumPy PCG64 uniform in each solid ellipsoid, rejection from the circumscribed box",
+  "paired_at_rest": true,
+  "lobes": [
+    {
+      "center_mm": [
+        -4.0,
+        1.6,
+        17.0
+      ],
+      "semiaxes_mm": [
+        3.6,
+        2.4,
+        2.4
+      ],
+      "particles_per_species": 28112
+    },
+    {
+      "center_mm": [
+        3.5,
+        -2.0,
+        20.0
+      ],
+      "semiaxes_mm": [
+        2.8,
+        3.0,
+        3.0
+      ],
+      "particles_per_species": 14056
+    }
+  ],
+  "nearest_PEC_emission_window_ps": [
+    248.7305950722983,
+    379.52676667732936
+  ],
+  "window_alignment": "P55DJ observation clock shifted by the change in shortest PEC-to-probe propagation time"
+}

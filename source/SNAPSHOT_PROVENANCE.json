@@ -1,0 +1,865 @@
+{
+  "purpose": "Curated source and compact research inputs, with archive coverage distinct from the original sealed release.",
+  "files": {
+    "JefiPIC-charge_conservation/EMsolver/__init__.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/EMsolver/__init__.py",
+      "bytes": 79,
+      "sha256": "5eff8fceef5c622e181d5a719b4dbddfc5366808d8b073c5a4893a86d435a50f",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/EMsolver/cuda_functions.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/EMsolver/cuda_functions.py",
+      "bytes": 10834,
+      "sha256": "5b62cccfef282d3455374d32ac6924f91e68ac9b23c59af422c5b0f1c52f602d",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/EMsolver/region_distance.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/EMsolver/region_distance.py",
+      "bytes": 4339,
+      "sha256": "ea9db9a860319c22205c7540075283ddbd07320faeb6a41415719590c19226fe",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/EMsolver/solver.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/EMsolver/solver.py",
+      "bytes": 6844,
+      "sha256": "78d5f1167250d6dd6dc324ba8177f3c326903cab38fc53a1a897bc5a2dcbd248",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/LICENSE.txt": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/Particle_transport/__init__.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/Particle_transport/__init__.py",
+      "bytes": 45,
+      "sha256": "19243e27fe7513e6374bcdb8967a19d76388b0e7f18775e182228464427d59b6",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/Particle_transport/cuda_kernels.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/Particle_transport/cuda_kernels.py",
+      "bytes": 28510,
+      "sha256": "fb55a46989cd26080180115b146ea805f62e057ad56e9c2a7619ce6ed3e936f7",
+      "kind": "exact archive member"
+    },
+    "JefiPIC-charge_conservation/Particle_transport/main.py": {
+      "origin": "work/relay_v9/JefiPIC_LocalFDTD_PEC_RELAY_v9_20261021/90_V7_ORIGINAL/JefiPIC_local_FDTD_PEC_SOURCE_COMPLETE_v7_READY_20261014.zip::JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v7_20261014/10_BASE_V6_1_SOURCE_COMPLETE/JefiPIC_local_FDTD_PEC_SOURCE_HANDOFF_v6_20261012/60_LIVE_SERVER_SOURCE/JefiPIC-charge_cobservation/Particle_transport/main.py",
+      "bytes": 13434,
+      "sha256": "19ebf0187f9dd6277d5558ff721a67aebece2036fdade274368fa404dc051830",
+      "kind": "exact archive member"
+    },
+    "stages/P55AY_REALCLOUD_B2_V032_20261118/cloud_source.py": {
+      "origin": "work/p55ay_realcloud_v032/cloud_source.py",
+      "bytes": 11480,
+      "sha256": "da9fb453850034d9f9f011712b2bce873042c747a26829987d716148eec06aa3",
+      "kind": "exact archive member"
+    },
+    "stages/P55AY_REALCLOUD_B2_V032_20261118/geometry.py": {
+      "origin": "work/p55ay_realcloud_v032/geometry.py",
+      "bytes": 3443,
+      "sha256": "286544c24c38e24a7a6af73115c3c2492fa54865b9c8ada675eef0cf34c80a18",
+      "kind": "exact archive member"
+    },
+    "stages/P55AY_REALCLOUD_B2_V032_20261118/motion.py": {
+      "origin": "work/p55ay_realcloud_v032/motion.py",
+      "bytes": 1932,
+      "sha256": "69c2a5a9eb7cfba6afc9074e639a0291173289cb1ed09ba73fda5556412c764b",
+      "kind": "exact archive member"
+    },
+    "stages/P55AY_REALCLOUD_B2_V032_20261118/native_geometry.py": {
+      "origin": "work/p55ay_realcloud_v032/native_geometry.py",
+      "bytes": 3037,
+      "sha256": "867ff11f6eb8cf23010404380470a61c3a9d6542cb358232e798896afc69c633",
+      "kind": "exact archive member"
+    },
+    "stages/P55BP_D072_INCIDENT_20261120/case_contract.py": {
+      "origin": "work/p55bp_d072_incident/case_contract.py",
+      "bytes": 2604,
+      "sha256": "ac25d62f42e87351f2788ebc8b6863a80a2a3909e1b2bb14b38517627c618024",
+      "kind": "exact archive member"
+    },
+    "stages/P55BP_D072_INCIDENT_20261120/jefi_model.py": {
+      "origin": "work/p55bp_d072_incident/jefi_model.py",
+      "bytes": 13651,
+      "sha256": "23b2740977958fa2fd81894ee1f30466c99f371e40385306bbd0f9e89cfd8dd5",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "dc0733334080bb35098e9f761311d7d81fc8c274485a4ff14d1117414d928426",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55BP_D072_INCIDENT_20261120/measure.py": {
+      "origin": "work/p55bp_d072_incident/measure.py",
+      "bytes": 8181,
+      "sha256": "e0b60ac6f122e828689bc928fc99a126800fc171300e50e92abf3485a0aa8cd6",
+      "kind": "exact archive member"
+    },
+    "stages/P55BP_D072_INCIDENT_20261120/review.py": {
+      "origin": "work/p55bp_d072_incident/review.py",
+      "bytes": 4026,
+      "sha256": "364347dc0e156edbb343fb4a06d1f4e6f32c56cdac96f0ffb3d2134aa3d7c78f",
+      "kind": "exact archive member"
+    },
+    "stages/P55BP_D072_INCIDENT_20261120/study.py": {
+      "origin": "work/p55bp_d072_incident/study.py",
+      "bytes": 5403,
+      "sha256": "45dcde2e5c3d048892fbfb05a5e902dcdaa78065343513b46137ee098cd1dc24",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "5c53a374dae99c25dab327e1bb616f709d1240d832221d352e884fd1e81429e0",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/closed_sigma_profile.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/closed_sigma_profile.py",
+      "bytes": 8354,
+      "sha256": "71cb387f171ac2edda1b22d7f694fb15ab8b4cff17c72146ca43c76b53d3ca26",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/compact_kernel.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/compact_kernel.py",
+      "bytes": 4870,
+      "sha256": "c56cbb3caabb82a2af0aa76a15beb9cbe6dfa2644a16756991e9dac4906de902",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/gpu_surface.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/gpu_surface.py",
+      "bytes": 11389,
+      "sha256": "677f13f734c993e59d3dab9b04fd49e0de17889fe0cacce929ae7878e73bf718",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/gpu_yee.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/gpu_yee.py",
+      "bytes": 7390,
+      "sha256": "c2f347135928191832a908e01559c833e074ff8cc52578db6a1006fd672e5d47",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/online_half_k.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/online_half_k.py",
+      "bytes": 5850,
+      "sha256": "41e457693f338fc39217630405d6851c01cba33455f29e1e7a0bf6efa8aa0096",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/online_history.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/online_history.py",
+      "bytes": 5217,
+      "sha256": "d06fa3e7ed42c8d4decbb7871028e8d29c6724db903b20830ed1642aaf1ff287",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/scatter_reduce_kernel.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/scatter_reduce_kernel.py",
+      "bytes": 7100,
+      "sha256": "9721fed3fd8184a609d5a21a7bef4e9aa863398255cd03498d2f05e73f9f3b11",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/sigma_gate_bench.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/sigma_gate_bench.py",
+      "bytes": 14882,
+      "sha256": "cece25ba62bfb79863a07279243ce3eed9a2793ca2a2004ad1f3abf99990bb52",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/sigma_gate_kernel.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/sigma_gate_kernel.py",
+      "bytes": 5471,
+      "sha256": "5f58b363dd59b5facb3e1ebfd8e46ad854f321f49b77728bc5000f3da4ed54ea",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/surface_half_k_kernel.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/surface_half_k_kernel.py",
+      "bytes": 5895,
+      "sha256": "878d12bbc374e588f7a1c0592787fe7d88d2f3955719dea5be04da4700da431d",
+      "kind": "exact archive member"
+    },
+    "stages/P55DG_SIGMA_GATE_FIX2_20261125/surface_profile.py": {
+      "origin": "work/p55dg_sigma_gate_fix2/surface_profile.py",
+      "bytes": 13324,
+      "sha256": "0c9ef186ab07ec0c84e4332e6cafb321f18846f1e4f3b457668c5185707c689a",
+      "kind": "exact archive member"
+    },
+    "stages/P55DI_GPU_MAPPER_20261125/gpu_mapper.py": {
+      "origin": "work/p55di_gpu_mapper/gpu_mapper.py",
+      "bytes": 9741,
+      "sha256": "345d90ffe7d7278a393ded7938d8d9e737ac96a084e57f3c6611152330da09dc",
+      "kind": "exact archive member"
+    },
+    "stages/P55DI_GPU_MAPPER_20261125/jefi_device_mapper_run.py": {
+      "origin": "work/p55di_gpu_mapper/jefi_device_mapper_run.py",
+      "bytes": 69959,
+      "sha256": "43810bcfb0b7ae51e2cd683d07d599e201303a5d8b95488e83099e55503fbf67",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "7ed4c70d6ba73c01faa3935d789f3d3691e6c2c78510e03456f26b6fc229078f",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55DI_GPU_MAPPER_20261125/online_sigma.py": {
+      "origin": "work/p55di_gpu_mapper/online_sigma.py",
+      "bytes": 1488,
+      "sha256": "25bb547df25a299894828b35e31787c34f66cb594e3ec92020806a884708bfce",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/face_rho_kernel.py": {
+      "origin": "work/p55ds_b2_natural_clock/face_rho_kernel.py",
+      "bytes": 3254,
+      "sha256": "a1213214d236a70cecf981d36a9d3682d925e8058cb3ebb1a30d6d164b627cf6",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/half_clock_device.py": {
+      "origin": "work/p55ds_b2_natural_clock/half_clock_device.py",
+      "bytes": 950,
+      "sha256": "9bdbee1343bd8385f8b4eaed1b6a1496e54e2f2d3f723e430789f74f1c6b8e6a",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/half_clock_query.py": {
+      "origin": "work/p55ds_b2_natural_clock/half_clock_query.py",
+      "bytes": 5644,
+      "sha256": "5e4378aca1d1db2929c6490eddcb3e5a0bd59f955dfed9aa43a89c0d7001b81c",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/kit.py": {
+      "origin": "work/p55ds_b2_natural_clock/kit.py",
+      "bytes": 13313,
+      "sha256": "aa1e33ccc15b3355c0a37a476231ae1bcf36c9817fe9b059adba034b32adb1d1",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "1a086df532cde6823e2d0c0e518eac7e071d4aaf6d1e6fc5ba335b5541a326c5",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/local_branch.py": {
+      "origin": "work/p55ds_b2_natural_clock/local_branch.py",
+      "bytes": 14291,
+      "sha256": "7138ddb70c7a2ed3ed2f7b0180cf111bb1527b4d18463114a3c6c1ee2b207164",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/native_reduce_kernel.py": {
+      "origin": "work/p55ds_b2_natural_clock/native_reduce_kernel.py",
+      "bytes": 5368,
+      "sha256": "156e19e3f9082ee7eeb167b001e98d5d12087edaef86e94da036d8edac252cb2",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/rho_half_kernel.py": {
+      "origin": "work/p55ds_b2_natural_clock/rho_half_kernel.py",
+      "bytes": 1392,
+      "sha256": "00f4c7ff591ab9e6e677b130526883c089b99f91ed0b29d703f22c41a5c63485",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/scatter_branch.py": {
+      "origin": "work/p55ds_b2_natural_clock/scatter_branch.py",
+      "bytes": 4707,
+      "sha256": "2afeaf16d7894c2037d87c36b64f7181afc3d8651885292fe5c3817b9b65696f",
+      "kind": "exact archive member"
+    },
+    "stages/P55DS_B2_NATURAL_CLOCK_20261127/yee_sigma.py": {
+      "origin": "work/p55ds_b2_natural_clock/yee_sigma.py",
+      "bytes": 6378,
+      "sha256": "e4a03e569356d8e86d6a0ee8505768cab68fd32a581a6d871017b2868a3ecbc8",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_case.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_case.py",
+      "bytes": 4578,
+      "sha256": "57fbeefbb1cb76f816007f40411fa63977649308639aee3369707855728cf5b0",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_controls.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_controls.py",
+      "bytes": 4319,
+      "sha256": "4096f4ad4e55eaf279a5cab7eee04e996fefd0fa0317e7abe6ea89d289f27c8d",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_face_integrals.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_face_integrals.py",
+      "bytes": 8064,
+      "sha256": "c4dfdc572ea859d28dd3ac74478418629e051db514f526f2c20b3d14e7a80ca8",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_measure.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_measure.py",
+      "bytes": 5523,
+      "sha256": "11a9034cc8a5d48961a6b416e367ea4a3c3419c89384601705743d5be7b75f45",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_query.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_query.py",
+      "bytes": 4978,
+      "sha256": "289921bff495089e2d7dc01a8842276b0c00ac251e29568736d0fd8d9175681c",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/dz_report.py": {
+      "origin": "work/p55dz_a_face_quadrature/dz_report.py",
+      "bytes": 4544,
+      "sha256": "9c390fa7f3bc60c58f13908037f4d9740dac1f95cd31d6001c58227d6c26ce29",
+      "kind": "exact archive member"
+    },
+    "stages/P55DZ_A_FACE_QUADRATURE_20261129/run_a_face_quadrature.py": {
+      "origin": "work/p55dz_a_face_quadrature/run_a_face_quadrature.py",
+      "bytes": 6101,
+      "sha256": "e80e864693bef20bb38ccdc040ea6395406150851378560632e53ca1245b077b",
+      "kind": "exact archive member"
+    },
+    "stages/P55EA_B2_ALL_FACE_QUADRATURE_20261129/ea_case.py": {
+      "origin": "work/p55ea_b2_all_face_quadrature/ea_case.py",
+      "bytes": 2636,
+      "sha256": "89876cce78f6176eb6ecb90d0ccb37ac11ca308500f5bd45146d7a016ebe4013",
+      "kind": "exact archive member"
+    },
+    "stages/P55EA_B2_ALL_FACE_QUADRATURE_20261129/ea_local.py": {
+      "origin": "work/p55ea_b2_all_face_quadrature/ea_local.py",
+      "bytes": 10683,
+      "sha256": "64c76cbf19781f3e9099b15a90e2f460032aea6559a9c651d1b7a4e2cbb8dbd8",
+      "kind": "exact archive member"
+    },
+    "stages/P55EA_B2_ALL_FACE_QUADRATURE_20261129/ea_report.py": {
+      "origin": "work/p55ea_b2_all_face_quadrature/ea_report.py",
+      "bytes": 7841,
+      "sha256": "a914d619b00b2fead460663e71d9359c8dbd61b2bf2fa988d5d4f5754cb3ae9c",
+      "kind": "exact archive member"
+    },
+    "stages/P55EA_B2_ALL_FACE_QUADRATURE_20261129/ea_tiled_query.py": {
+      "origin": "work/p55ea_b2_all_face_quadrature/ea_tiled_query.py",
+      "bytes": 6751,
+      "sha256": "de2d5d5bcb79e9b9e07a6ded4db65a08a4552ce1c64ced85212dfb1c4cdb9ce9",
+      "kind": "exact archive member"
+    },
+    "stages/P55EA_B2_ALL_FACE_QUADRATURE_20261129/run_b2_all_face.py": {
+      "origin": "work/p55ea_b2_all_face_quadrature/run_b2_all_face.py",
+      "bytes": 9738,
+      "sha256": "75d2a2f623027fd1ab3724d35d8947edc267b24328f59fa4ccb172c9fc1f4913",
+      "kind": "exact archive member"
+    },
+    "stages/P55EC_D072_ONLINE_G4_20261129/ec_incident.py": {
+      "origin": "work/p55ec_d072_online_g4/ec_incident.py",
+      "bytes": 7118,
+      "sha256": "c5c1a2add9d38c2be09f08063f18ae5ab25788858f18bf5928fb916439a03461",
+      "kind": "exact archive member"
+    },
+    "stages/P55EC_D072_ONLINE_G4_20261129/ec_online.py": {
+      "origin": "work/p55ec_d072_online_g4/ec_online.py",
+      "bytes": 12893,
+      "sha256": "b175a53d3ab853f754eca232105ba44320318a5d9dd4d101af4548356777cdcb",
+      "kind": "exact archive member"
+    },
+    "stages/P55EF_D072_INCIDENT_STAGE_20261130/g4_profile.py": {
+      "origin": "work/p55ef_d072_incident_stage/g4_profile.py",
+      "bytes": 5379,
+      "sha256": "8d7e38fe15a53ebe3cbef571f290d6339f258fc468560341ed52b2ef4102cde9",
+      "kind": "exact archive member"
+    },
+    "stages/P55EG_D072_G4_CACHE_20261130/cache_build.py": {
+      "origin": "work/p55eg_d072_g4_cache/cache_build.py",
+      "bytes": 8638,
+      "sha256": "17a64107bf2521e7deb43d98a48b992084d3a45441527f1f466ff34c37025114",
+      "kind": "exact archive member"
+    },
+    "stages/P55EG_D072_G4_CACHE_20261130/cache_eval.py": {
+      "origin": "work/p55eg_d072_g4_cache/cache_eval.py",
+      "bytes": 10099,
+      "sha256": "c5c54752e5c006c481d64aa7b5914fa6e2be94429e6648aced09d9b1dab0cea9",
+      "kind": "exact archive member"
+    },
+    "stages/P55EG_D072_G4_CACHE_20261130/cache_index.py": {
+      "origin": "work/p55eg_d072_g4_cache/cache_index.py",
+      "bytes": 11226,
+      "sha256": "410d3566deac5be434399927e375ad0b3dd156087c593040843f6d8ac38980ab",
+      "kind": "exact archive member"
+    },
+    "stages/P55EH_D072_ONLINE_CACHE_20261130/eh_compare.py": {
+      "origin": "work/p55eh_d072_online_cache/eh_compare.py",
+      "bytes": 19281,
+      "sha256": "4f460a1d9c0d7e0cc60944185d03da141338ca7cc4e574e89448fd0d69ec0fff",
+      "kind": "exact archive member"
+    },
+    "stages/P55EH_D072_ONLINE_CACHE_20261130/eh_incident.py": {
+      "origin": "work/p55eh_d072_online_cache/eh_incident.py",
+      "bytes": 11866,
+      "sha256": "e99340651c0e448cae13001dc1f9f0fcd49715153324bb22e141b689ab266efc",
+      "kind": "exact archive member"
+    },
+    "stages/P55EH_D072_ONLINE_CACHE_20261130/eh_online.py": {
+      "origin": "work/p55eh_d072_online_cache/eh_online.py",
+      "bytes": 20282,
+      "sha256": "e60012f5b116633eee4776ae39d00b9117d353ba30205e6e714856e44cc09e20",
+      "kind": "exact archive member"
+    },
+    "stages/P55EH_D072_ONLINE_CACHE_20261130/run_online_cache.py": {
+      "origin": "work/p55eh_d072_online_cache/run_online_cache.py",
+      "bytes": 18258,
+      "sha256": "32be4575ef6ce51920401822ea41b3e69ee2cd1728ac307af67c6a6d41b2321f",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "18279b35abf93451da6bbeaadad11d48ab7fd14e429ee3e850827a5ccf3d3da2",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55EI_D072_CACHE_MICROBENCH_FIX1_20261130/ei_fallback.py": {
+      "origin": "work/p55ei_d072_cache_microbench_fix1/ei_fallback.py",
+      "bytes": 5414,
+      "sha256": "fc2780fb61eb806cb979d3bb3ec2a4e2dd6b233cc307136cdb0bb474be0a7644",
+      "kind": "exact archive member"
+    },
+    "stages/P55EI_D072_CACHE_MICROBENCH_FIX1_20261130/ei_query.py": {
+      "origin": "work/p55ei_d072_cache_microbench_fix1/ei_query.py",
+      "bytes": 7611,
+      "sha256": "f15d98cfae08c718908765b9ee29a47d8702b61e57ab27336a4710a6d1f6dc56",
+      "kind": "exact archive member"
+    },
+    "stages/P55EI_D072_CACHE_MICROBENCH_FIX1_20261130/ei_taps.py": {
+      "origin": "work/p55ei_d072_cache_microbench_fix1/ei_taps.py",
+      "bytes": 4673,
+      "sha256": "669244b10a1485cbd552c709869cff29633dcfe5cc260aff32ec716f7650378d",
+      "kind": "exact archive member"
+    },
+    "stages/P55EJ_D072_STABLE_KNOTS_20261130/ej_dispatch.py": {
+      "origin": "work/p55ej_d072_stable_knots/ej_dispatch.py",
+      "bytes": 10918,
+      "sha256": "156393dfdd2e693d20f110fe8a96c15290c68e72fe44fabd8ca1daa78b1f692a",
+      "kind": "exact archive member"
+    },
+    "stages/P55EJ_D072_STABLE_KNOTS_20261130/ej_online.py": {
+      "origin": "work/p55ej_d072_stable_knots/ej_online.py",
+      "bytes": 3472,
+      "sha256": "2bd4c7f2706d4a07239c9b35e414d43bf1a359797d202cdc88be71d0807c36a3",
+      "kind": "exact archive member"
+    },
+    "stages/P55EJ_D072_STABLE_KNOTS_20261130/ej_stable.py": {
+      "origin": "work/p55ej_d072_stable_knots/ej_stable.py",
+      "bytes": 10253,
+      "sha256": "d9a7c3d21ee2ec8651ce79afeecbb7ad9369a6097f3eb9c9f7522bb7aaae723f",
+      "kind": "exact archive member"
+    },
+    "stages/P55EJ_D072_STABLE_KNOTS_20261130/run_online_ej.py": {
+      "origin": "work/p55ej_d072_stable_knots/run_online_ej.py",
+      "bytes": 20362,
+      "sha256": "517bb4491bb8ec1765d36ea38f97bc15a6835ae71bd7809e28fc18d80f65d035",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "eff2ed69c5e294f1edacdde8c9a3b71cc1652d00e60b0ec62c71ff421dbdcc6b",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55EK_D072_WALL_QUERY_20261130/ek_online.py": {
+      "origin": "work/p55ek_d072_wall_query/ek_online.py",
+      "bytes": 7111,
+      "sha256": "d445477823eb24580af7b50928c7a8a491b7234d4cec7b2f6469aa911777e73b",
+      "kind": "exact archive member"
+    },
+    "stages/P55EK_D072_WALL_QUERY_20261130/ek_tangent.py": {
+      "origin": "work/p55ek_d072_wall_query/ek_tangent.py",
+      "bytes": 14433,
+      "sha256": "e7d86b8a6d7523955cd1975efac6c2758e3bdbdfd5dc10de5da10e5145654a35",
+      "kind": "exact archive member"
+    },
+    "stages/P55EK_D072_WALL_QUERY_20261130/ek_wall.py": {
+      "origin": "work/p55ek_d072_wall_query/ek_wall.py",
+      "bytes": 7003,
+      "sha256": "a701739ff739476825bf979a57c4d365a3d131397319b8eed7f2392ec6ff2a2e",
+      "kind": "exact archive member"
+    },
+    "stages/P55EK_D072_WALL_QUERY_20261130/run_online_ek.py": {
+      "origin": "work/p55ek_d072_wall_query/run_online_ek.py",
+      "bytes": 18704,
+      "sha256": "0ca39ab8c6c0e78d0331a5b1dd954f78a2b117667a864be378f044a4e769c7b7",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "7b4a8904606a11d0cae674ee39b45d06c6ea1f3e0bf906c601f0f8981214b55e",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55EK_D072_WALL_QUERY_20261130/run_wall_query.py": {
+      "origin": "work/p55ek_d072_wall_query/run_wall_query.py",
+      "bytes": 20769,
+      "sha256": "6eed7d091f18b12a1d84cef2c077d82d50145af90508ebcd558addd4b3f3b357",
+      "kind": "exact archive member"
+    },
+    "stages/P55EQ_D072_WARPX_FREE_20261202/eq_reference.py": {
+      "origin": "work/p55eq_d072_warpx_free/eq_reference.py",
+      "bytes": 19369,
+      "sha256": "b5396dbc279601c2df8c609bfff494ae6a7db2d119e21e1e6aebb1c385aba8ed",
+      "kind": "exact archive member"
+    },
+    "stages/P55ES_DISTANCE_CURVE_20261202/curve_outputs.py": {
+      "origin": "work/p55es_distance_curve/curve_outputs.py",
+      "bytes": 5747,
+      "sha256": "523a8bb0f6234a5eda2a1b7633ecab7409108dd61c0ecff7484e621639443824",
+      "kind": "exact archive member"
+    },
+    "stages/P55ES_DISTANCE_CURVE_20261202/distance_evidence.py": {
+      "origin": "work/p55es_distance_curve/distance_evidence.py",
+      "bytes": 9914,
+      "sha256": "a3fb5cc860136af0ddb8c2d4f3e84a514531ae183332e6422d6357ba807808a3",
+      "kind": "exact archive member"
+    },
+    "stages/P55ES_DISTANCE_CURVE_20261202/run_distance_curve.py": {
+      "origin": "work/p55es_distance_curve/run_distance_curve.py",
+      "bytes": 21877,
+      "sha256": "70eabd7f40569296d71244531bfd0c8f0b3f19d83b455c8a122c1aa635dcc312",
+      "kind": "exact archive member"
+    },
+    "stages/P55ET_PLATE_G4_WARPX_20261202/plate_data.py": {
+      "origin": "work/p55et_plate_g4/plate_data.py",
+      "bytes": 8586,
+      "sha256": "17f97c38b84e4fc79a76e427d0ac515918365d95fcb65e5fd4234fc6d9ba78b2",
+      "kind": "exact archive member"
+    },
+    "stages/P55ET_PLATE_G4_WARPX_20261202/plate_g4.py": {
+      "origin": "work/p55et_plate_g4/plate_g4.py",
+      "bytes": 25779,
+      "sha256": "9a4e073baa2aacfc0bd09151ab81f7d20ea9fa401f9d9a4605fa7af1042b9025",
+      "kind": "exact archive member"
+    },
+    "stages/P55ET_PLATE_G4_WARPX_20261202/plate_geom.py": {
+      "origin": "work/p55et_plate_g4/plate_geom.py",
+      "bytes": 2304,
+      "sha256": "589809b27fd47ec1e5a52d7a9c6243a374ca85df0791667cde77c13bb4d675af",
+      "kind": "exact archive member"
+    },
+    "stages/P55ET_PLATE_G4_WARPX_20261202/plate_warpx.py": {
+      "origin": "work/p55et_plate_g4/plate_warpx.py",
+      "bytes": 12077,
+      "sha256": "5d9ddb81fa4e2a9e542b30b80242f67cde00f06b2b6922e29c48e4d8ca6fd591",
+      "kind": "exact archive member"
+    },
+    "stages/P55ET_PLATE_G4_WARPX_20261202/run_plate.py": {
+      "origin": "work/p55et_plate_g4/run_plate.py",
+      "bytes": 16627,
+      "sha256": "5419d328924d686c1c389b9767ea70c93e9bba194a398f9730254fc5165159a0",
+      "kind": "exact archive member"
+    },
+    "stages/P55EV_D625_PAIR_20261202/ev_launch.py": {
+      "origin": "work/p55ev_d625_pair/ev_launch.py",
+      "bytes": 5687,
+      "sha256": "9a313879821b075c164d3ad1e4e4118a0a74db085e2b567b452c56dc8dc393a8",
+      "kind": "exact archive member"
+    },
+    "stages/P55EV_D625_PAIR_20261202/ev_results.py": {
+      "origin": "work/p55ev_d625_pair/ev_results.py",
+      "bytes": 11936,
+      "sha256": "a2273fb68d1ee4ece49c77239a3401b70fd7ee5d17497a65da749679e43b41f5",
+      "kind": "exact archive member"
+    },
+    "stages/P55EV_D625_PAIR_20261202/run_d625_pair.py": {
+      "origin": "work/p55ev_d625_pair/run_d625_pair.py",
+      "bytes": 14599,
+      "sha256": "1badb2b1b83eb3dbd0ab462d5cb598bf616524cab25fd4abd73ba9c80edd2c9a",
+      "kind": "exact archive member"
+    },
+    "stages/P55FE_PLATE_FINE_FREE_FIX1_20261203/compare_online_free.py": {
+      "origin": "work/p55fe_plate_fine_free_fix1/compare_online_free.py",
+      "bytes": 13594,
+      "sha256": "96e8d9d7642ca69686366a390225f9c9b67a00f89111c6d5cbd60596e9e308f2",
+      "kind": "exact archive member"
+    },
+    "stages/P55FE_PLATE_FINE_FREE_FIX1_20261203/fine_free_worker.py": {
+      "origin": "work/p55fe_plate_fine_free_fix1/fine_free_worker.py",
+      "bytes": 22643,
+      "sha256": "3f96f62c2e648fd93089a5cafedc287b316c44562b6dda397584b500d6f53dc0",
+      "kind": "exact archive member"
+    },
+    "stages/P55FE_PLATE_FINE_FREE_FIX1_20261203/run_fine_free.py": {
+      "origin": "work/p55fe_plate_fine_free_fix1/run_fine_free.py",
+      "bytes": 12491,
+      "sha256": "821c7ff4570130899d2610185bd2199bfb4f8a09f813c1e87436043a4b0fa5ad",
+      "kind": "exact archive member"
+    },
+    "stages/P55FF_PLATE_FINE_PEC_FIX2_20261203/compare_online_pec.py": {
+      "origin": "work/p55ff_plate_fine_pec_fix2/compare_online_pec.py",
+      "bytes": 14126,
+      "sha256": "9e2f45f22c2caaea6e13cb2a192a451e2ba38267773948e2cba2938816e7383f",
+      "kind": "exact archive member"
+    },
+    "stages/P55FF_PLATE_FINE_PEC_FIX2_20261203/fine_pec_worker.py": {
+      "origin": "work/p55ff_plate_fine_pec_fix2/fine_pec_worker.py",
+      "bytes": 31860,
+      "sha256": "b61600a2242a93031481d075734c393883fc1487839b80d8af168ba3ab40ccd3",
+      "kind": "exact archive member"
+    },
+    "stages/P55FF_PLATE_FINE_PEC_FIX2_20261203/reuse_pec.py": {
+      "origin": "work/p55ff_plate_fine_pec_fix2/reuse_pec.py",
+      "bytes": 17745,
+      "sha256": "9fc1069e5259cb3d6a1d044ba152c80c6e46459f52efebbf4e0a77b017b90957",
+      "kind": "exact archive member"
+    },
+    "stages/P55FF_PLATE_FINE_PEC_FIX2_20261203/run_fine_pec.py": {
+      "origin": "work/p55ff_plate_fine_pec_fix2/run_fine_pec.py",
+      "bytes": 13786,
+      "sha256": "aadc73549c5861d82e5909938de996164c89f3dbc181d85a02bcae1be0d94322",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/archive.py": {
+      "origin": "work/p55fk_d625_huygens/archive.py",
+      "bytes": 6017,
+      "sha256": "2c769c2974cc48177711cda1d5da19d8a98f7c32dcd228c02b67a64674e8b637",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/capture.py": {
+      "origin": "work/p55fk_d625_huygens/capture.py",
+      "bytes": 11458,
+      "sha256": "67af91a675c59e2d43c32c59efafa2ae198c3fd839749c0939537bfc2c0eb683",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/capture_pair.py": {
+      "origin": "work/p55fk_d625_huygens/capture_pair.py",
+      "bytes": 9927,
+      "sha256": "b515e1e3edfec9a3be17b71a25e5a6664e962d37d08260162d828b9f66ca00d4",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/case.py": {
+      "origin": "work/p55fk_d625_huygens/case.py",
+      "bytes": 10816,
+      "sha256": "633c9e3baf53b39cf06e61a9246c6441612e11c5536d2a03544549e80a40d05a",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/gpu_activity.py": {
+      "origin": "work/p55fk_d625_huygens/gpu_activity.py",
+      "bytes": 7914,
+      "sha256": "a29eeae4cab692fe2a2bc10dfb9fa44e8a2e4bae4f949b987c6c9813242fb8ca",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/metrics.py": {
+      "origin": "work/p55fk_d625_huygens/metrics.py",
+      "bytes": 9550,
+      "sha256": "a08ac493edbfe769f870ac0377324258f338b22ed5eb833810b61c09917424d1",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/native.py": {
+      "origin": "work/p55fk_d625_huygens/native.py",
+      "bytes": 13476,
+      "sha256": "3e3855a4cee8a1702a107e456d6dc7ad8562dec5c03aa439bf631ab225125c5a",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/projection.py": {
+      "origin": "work/p55fk_d625_huygens/projection.py",
+      "bytes": 11617,
+      "sha256": "b59609f50cd65e3709290387156d3f35743a37ad1cae2c44d650d15cefffe3ca",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/run_d625_projection.py": {
+      "origin": "work/p55fk_d625_huygens/run_d625_projection.py",
+      "bytes": 15126,
+      "sha256": "c04ac8ac9d7132072f39dc3a1365e27d27d67bd5dd72e92567d61924f5062f2a",
+      "kind": "exact archive member"
+    },
+    "stages/P55FK_D625_HUYGENS_20261206/runtime.py": {
+      "origin": "work/p55fk_d625_huygens/runtime.py",
+      "bytes": 11445,
+      "sha256": "dd8d45033dba9e7f9513cb7267ff9ab59c82f161d2ad8868f341f1757133ab82",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/analysis.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/analysis.py",
+      "bytes": 3842,
+      "sha256": "724a2ac47420821a5910ae7e6a425466bef36315534745b19780a4b3773d4bb3",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/case.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/case.py",
+      "bytes": 9279,
+      "sha256": "f1937004eaab0c754f47acb0fd7f7dc175bed412097e2083a265a3cea26b0331",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/closed_experiment.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/closed_experiment.py",
+      "bytes": 11270,
+      "sha256": "d8f907ffca4970f8af6da3c0d04c9aa2479393541751b6e667441eaa84a3b36a",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/closed_replay.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/closed_replay.py",
+      "bytes": 1526,
+      "sha256": "c31cf41103e13612e68f2eac6791b83bc23c42c825744fa30a9bc812579a2289",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/common.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/common.py",
+      "bytes": 4516,
+      "sha256": "865ddcb1230ee7f379061436326adbbf0721a64f8576a33e3b478bfad4cdb463",
+      "kind": "path-relocated snapshot",
+      "original_sha256": "d6e55ebc30b2044c08f31c851077ec98da0be6c724db280e1f2f5407ec2d2b83",
+      "adaptation": "Replace the former data-generation root with JEFIPIC_DATA_GENERATION, relative to the working directory by default."
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/experiment.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/experiment.py",
+      "bytes": 11764,
+      "sha256": "f63a8a3be7c221cc401526f162e3ab381505c040f0eb6b73aedcf36e91172188",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/native_replay.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/native_replay.py",
+      "bytes": 5122,
+      "sha256": "027c3b8a61858c8e31cca1beda5398d23223940619d2bc82044ef79781ba839f",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/report_json.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/report_json.py",
+      "bytes": 1017,
+      "sha256": "309bfb700da25ad3fd0e626af728ebffb6cda301c6fa27d017c79881dc0e55fd",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/run_fl.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/run_fl.py",
+      "bytes": 20355,
+      "sha256": "17ac399fb18fe6da4cb80c4c37ee9ac651ebd9358bb6a86a6b37dbcfde39c4a3",
+      "kind": "exact archive member"
+    },
+    "stages/P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206/yee_sigma.py": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1/yee_sigma.py",
+      "bytes": 6378,
+      "sha256": "e4a03e569356d8e86d6a0ee8505768cab68fd32a581a6d871017b2868a3ecbc8",
+      "kind": "exact archive member"
+    },
+    "v023_authored_support/helpers.py": {
+      "origin": "tmp/JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/helpers.py",
+      "bytes": 5439,
+      "sha256": "c1bcdeb6978273fc5bd7ff22119e6c3d3c27cd7775a5186a059b59d3ddac73ae",
+      "kind": "exact archive member"
+    },
+    "v023_authored_support/jefimenko_state.py": {
+      "origin": "tmp/JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/jefimenko_state.py",
+      "bytes": 6357,
+      "sha256": "687d5d1ed0b7dad1b364394ccc1047d6699ca5b195e184a5b154a6e4f6323d83",
+      "kind": "exact archive member"
+    },
+    "v023_authored_support/source_mapper.py": {
+      "origin": "tmp/JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/source_mapper.py",
+      "bytes": 1996,
+      "sha256": "783cc08e035d18811ed72468df37a34a60b43b7ce2cf291dbb638360284bd237",
+      "kind": "exact archive member"
+    },
+    "v023_authored_support/streaming_local.py": {
+      "origin": "tmp/JefiPIC_Benchmark_A_Gate3_A0v004_refinedPEC_v008/v023_runtime/jefipic_support/streaming_local.py",
+      "bytes": 4239,
+      "sha256": "91cc24b97abe6732ff938c85bdbe9c796a191784569f064bda748d422d898639",
+      "kind": "exact archive member"
+    },
+    "v032_tools/200_cc_cic_face_deposition_v032.py": {
+      "origin": "tmp/p55fe_reuse_cpu_4ggq7o5r/v032_tools/200_cc_cic_face_deposition_v032.py",
+      "bytes": 13527,
+      "sha256": "6ee7903457401257a58d9c9950e973c34b94dcea932f1fc8a776c04b279d9bc8",
+      "kind": "exact archive member"
+    },
+    "v032_tools/201_staggered_jefi_v61_timeindex_v032.py": {
+      "origin": "tmp/p55fe_reuse_cpu_4ggq7o5r/v032_tools/201_staggered_jefi_v61_timeindex_v032.py",
+      "bytes": 13835,
+      "sha256": "0819e3c93f30363c659a880110276cf9d5bca0758492fa9335f3f51cb781c31a",
+      "kind": "exact archive member"
+    },
+    "v035_tools/222_v035_common.py": {
+      "origin": "tmp/p55fe_reuse_cpu_4ggq7o5r/v035_tools/222_v035_common.py",
+      "bytes": 6409,
+      "sha256": "2409cd05f733f05df065027fc0c9d84126d5f8b220816954c3d2570aa5b0f7b4",
+      "kind": "exact archive member"
+    },
+    "v035_tools/v036_fixed_index_mask_kernels.py": {
+      "origin": "tmp/p55fe_reuse_cpu_4ggq7o5r/v035_tools/v036_fixed_index_mask_kernels.py",
+      "bytes": 9825,
+      "sha256": "b0267d64a41f342845cb7e5543af1e00ec289d0c1c6520bd294ff3a2eee69061",
+      "kind": "exact archive member"
+    },
+    "v035_tools/v036_realtime_cic_audit.py": {
+      "origin": "tmp/p55fe_reuse_cpu_4ggq7o5r/v035_tools/v036_realtime_cic_audit.py",
+      "bytes": 14699,
+      "sha256": "c41ebf95f5347b13a430d8ea21f5bd72629d36d14b4b354d4b69110c3f366f39",
+      "kind": "exact archive member"
+    }
+  },
+  "stages": {
+    "P55BP_D072_INCIDENT_20261120": {
+      "origin": "work/p55bp_d072_incident",
+      "archive_manifest_sha256": "b84238632004a4f72bc85307a3835c06c0c475a1b46f0449e13e9f9cabe8faa4",
+      "selected_snapshot_file_count": 5
+    },
+    "P55AY_REALCLOUD_B2_V032_20261118": {
+      "origin": "work/p55ay_realcloud_v032",
+      "archive_manifest_sha256": "69e1c237e2241ae2340b99c26b141e0012c8b98f1d5252c322590dcdda372820",
+      "selected_snapshot_file_count": 4
+    },
+    "P55DS_B2_NATURAL_CLOCK_20261127": {
+      "origin": "work/p55ds_b2_natural_clock",
+      "archive_manifest_sha256": "8629d5a9de4fdec14581c435346bfe86fb649d3ad7675243023f5e7f52d8a39d",
+      "selected_snapshot_file_count": 9
+    },
+    "P55DZ_A_FACE_QUADRATURE_20261129": {
+      "origin": "work/p55dz_a_face_quadrature",
+      "archive_manifest_sha256": "1ecfdb1aa817e2f0e515307d0a37828c864a0e14563bc828ecf56e6051866342",
+      "selected_snapshot_file_count": 7
+    },
+    "P55EA_B2_ALL_FACE_QUADRATURE_20261129": {
+      "origin": "work/p55ea_b2_all_face_quadrature",
+      "archive_manifest_sha256": "e43314fa4f632c14d4048ea2ccabd9936c842a2dcba0e187647b2d550cc2c1a5",
+      "selected_snapshot_file_count": 5
+    },
+    "P55EC_D072_ONLINE_G4_20261129": {
+      "origin": "work/p55ec_d072_online_g4",
+      "archive_manifest_sha256": "98171543dc1b154a2f6959740adb789d46be39c40f92931272478c5f1b0ce90d",
+      "selected_snapshot_file_count": 2
+    },
+    "P55EF_D072_INCIDENT_STAGE_20261130": {
+      "origin": "work/p55ef_d072_incident_stage",
+      "archive_manifest_sha256": "7e34d8e15f122f8b19e8c1879d7eebc60ac1dd10107b470a2e9f8eb42a7b9153",
+      "selected_snapshot_file_count": 1
+    },
+    "P55EG_D072_G4_CACHE_20261130": {
+      "origin": "work/p55eg_d072_g4_cache",
+      "archive_manifest_sha256": "5ddf08468ec315f6cd72dbae6e6a02cb52b2631c482879a9152b57143e34b638",
+      "selected_snapshot_file_count": 3
+    },
+    "P55EH_D072_ONLINE_CACHE_20261130": {
+      "origin": "work/p55eh_d072_online_cache",
+      "archive_manifest_sha256": "fc8be2c5be30a788ac231e39c6bfecc5846780dcd06fad4e8dacc5afd33f1dbb",
+      "selected_snapshot_file_count": 4
+    },
+    "P55EI_D072_CACHE_MICROBENCH_FIX1_20261130": {
+      "origin": "work/p55ei_d072_cache_microbench_fix1",
+      "archive_manifest_sha256": "dd0d7ca55b2a96e76fe3800bc03a5bb5cfbc69543d521c48cff3ff62cbab3e5b",
+      "selected_snapshot_file_count": 3
+    },
+    "P55EJ_D072_STABLE_KNOTS_20261130": {
+      "origin": "work/p55ej_d072_stable_knots",
+      "archive_manifest_sha256": "ea0b22704455ba3ddddf7baf61beda013cfeaebee14bef38981639dad13e583a",
+      "selected_snapshot_file_count": 4
+    },
+    "P55EK_D072_WALL_QUERY_20261130": {
+      "origin": "work/p55ek_d072_wall_query",
+      "archive_manifest_sha256": "2478ca3ab98853d91ab7666664dcccecca684fc6e021f327284dba153c5bf65c",
+      "selected_snapshot_file_count": 5
+    },
+    "P55FF_PLATE_FINE_PEC_FIX2_20261203": {
+      "origin": "work/p55ff_plate_fine_pec_fix2",
+      "archive_manifest_sha256": "d33b34dd9c36d37f5a1a65470264152854ad3961b9427e042e5343018635ba51",
+      "selected_snapshot_file_count": 4
+    },
+    "P55FE_PLATE_FINE_FREE_FIX1_20261203": {
+      "origin": "work/p55fe_plate_fine_free_fix1",
+      "archive_manifest_sha256": "6faecdf9ffc1df6e78b4eec09615d3935f6f46a08d49d85c18904d1180d69d3a",
+      "selected_snapshot_file_count": 3
+    },
+    "P55ET_PLATE_G4_WARPX_20261202": {
+      "origin": "work/p55et_plate_g4",
+      "archive_manifest_sha256": "9ac35ad966c6aca59a174016c0e394f73f41976aa97cf8a451e535aae0d09ccc",
+      "selected_snapshot_file_count": 5
+    },
+    "P55FL_B1_CLOSED_YEE_RESOURCE_FIX1_20261206": {
+      "origin": "work/p55fl_b1_closed_yee_resource_fix1",
+      "archive_manifest_sha256": "ee95a8fc4a731028961a7a691281465076ab1913fff01618801d545bd004185e",
+      "selected_snapshot_file_count": 10
+    },
+    "P55EV_D625_PAIR_20261202": {
+      "origin": "work/p55ev_d625_pair",
+      "archive_manifest_sha256": "a22d68943abb27fe00b26e6c3fd6f28b968a00d2b05939e7916a17fe88590564",
+      "selected_snapshot_file_count": 3
+    },
+    "P55ES_DISTANCE_CURVE_20261202": {
+      "origin": "work/p55es_distance_curve",
+      "archive_manifest_sha256": "8060b2e1d636d00c482c4898b003b660ecb86bf1297420e460c8e2a958207b5d",
+      "selected_snapshot_file_count": 3
+    },
+    "P55EQ_D072_WARPX_FREE_20261202": {
+      "origin": "work/p55eq_d072_warpx_free",
+      "archive_manifest_sha256": "fd75e78e9aa196ae37aa79e9700c1f6b6c27529a7d76aa63c7da9a4c88ea3b9e",
+      "selected_snapshot_file_count": 1
+    },
+    "P55FK_D625_HUYGENS_20261206": {
+      "origin": "work/p55fk_d625_huygens",
+      "archive_manifest_sha256": "4be914ec9f9c55664f8eab63ce41c796cb132637476ab9cefe66dfdfc5364c93",
+      "selected_snapshot_file_count": 10
+    },
+    "P55DI_GPU_MAPPER_20261125": {
+      "origin": "work/p55di_gpu_mapper",
+      "archive_manifest_sha256": "ea1096a3c50506b23c3e9349fb813e2e49ee8f3cf0aece1fe1532683dc34356b",
+      "selected_snapshot_file_count": 3
+    },
+    "P55DG_SIGMA_GATE_FIX2_20261125": {
+      "origin": "work/p55dg_sigma_gate_fix2",
+      "archive_manifest_sha256": "4135dbc31a42edd151261204999e65e077585e81c7347c01224ff77ca05f210c",
+      "selected_snapshot_file_count": 11
+    }
+  }
+}
