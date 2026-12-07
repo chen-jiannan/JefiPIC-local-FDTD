@@ -36,6 +36,12 @@ The CPU verification command runs from these files. A complete GPU rerun uses th
 
 Copyright 2026 Jian-Nan Chen.
 
-The software source code and scripts are licensed under the [Apache License, Version 2.0](LICENSE). The bundled legacy JefiPIC subtree retains its [original license file](source/JefiPIC-charge_conservation/LICENSE.txt) and source provenance.
+The software source code and scripts are licensed under the
+[Apache License, Version 2.0](LICENSE). The bundled legacy JefiPIC subtree
+retains its [original license file](source/JefiPIC-charge_conservation/LICENSE.txt)
+and source provenance.
 
-WarpX and AMReX are external dependencies distributed under their own licenses. Benchmark inputs, archived waveforms, and performance records are research artifacts outside the scope of the software license.
+Benchmark inputs, archived waveforms, and performance records are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+WarpX and AMReX are external dependencies distributed under their own licenses.
