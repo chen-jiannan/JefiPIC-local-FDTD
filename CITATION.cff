@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this research artifact and its accompanying paper when using the code or benchmark data."
 title: "JefiPIC-local-FDTD"
 type: software
+version: 1.0.0
+license: Apache-2.0
 authors:
   - family-names: Chen
     given-names: Jian-Nan
@@ -12,3 +14,10 @@ authors:
   - family-names: Li
     given-names: Yong-Dong
     orcid: "https://orcid.org/0000-0001-8756-0438"
+abstract: "Research code, benchmark inputs, and archived verification data for Retarded-Integral Particle-in-Cell with Local FDTD for Conducting Boundaries and Remote Field Sampling."
+keywords:
+  - particle-in-cell
+  - Jefimenko's equations
+  - FDTD
+  - retarded integral
+  - electromagnetic simulation
